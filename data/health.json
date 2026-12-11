@@ -1,473 +1,6 @@
 {
   "scans": [
     {
-      "at": "2026-11-27T09:01:50+00:00",
-      "boards": [
-        {
-          "source": "greenhouse/cloudflare",
-          "status": "ok",
-          "postings": 530
-        },
-        {
-          "source": "greenhouse/datadog",
-          "status": "ok",
-          "postings": 390
-        },
-        {
-          "source": "greenhouse/groww",
-          "status": "ok",
-          "postings": 9
-        },
-        {
-          "source": "greenhouse/mongodb",
-          "status": "ok",
-          "postings": 421
-        },
-        {
-          "source": "greenhouse/elastic",
-          "status": "ok",
-          "postings": 375
-        },
-        {
-          "source": "greenhouse/rubrik",
-          "status": "ok",
-          "postings": 222
-        },
-        {
-          "source": "greenhouse/databricks",
-          "status": "ok",
-          "postings": 879
-        },
-        {
-          "source": "greenhouse/gitlab",
-          "status": "ok",
-          "postings": 243
-        },
-        {
-          "source": "greenhouse/cockroachlabs",
-          "status": "ok",
-          "postings": 11
-        },
-        {
-          "source": "greenhouse/stripe",
-          "status": "ok",
-          "postings": 767
-        },
-        {
-          "source": "greenhouse/airtable",
-          "status": "ok",
-          "postings": 7
-        },
-        {
-          "source": "greenhouse/figma",
-          "status": "ok",
-          "postings": 141
-        },
-        {
-          "source": "lever/palantir",
-          "status": "ok",
-          "postings": 305
-        },
-        {
-          "source": "lever/zeta",
-          "status": "ok",
-          "postings": 38
-        },
-        {
-          "source": "lever/spotify",
-          "status": "ok",
-          "postings": 97
-        },
-        {
-          "source": "himalayas/devops engineer",
-          "status": "ok",
-          "postings": 20
-        },
-        {
-          "source": "himalayas/site reliability engineer",
-          "status": "ok",
-          "postings": 20
-        },
-        {
-          "source": "himalayas/cloud engineer",
-          "status": "ok",
-          "postings": 20
-        },
-        {
-          "source": "himalayas/linux administrator",
-          "status": "ok",
-          "postings": 20
-        },
-        {
-          "source": "ashby/abby-care",
-          "status": "ok",
-          "postings": 26
-        },
-        {
-          "source": "ashby/Abound",
-          "status": "ok",
-          "postings": 11
-        },
-        {
-          "source": "ashby/abridge",
-          "status": "ok",
-          "postings": 34
-        },
-        {
-          "source": "ashby/abundant",
-          "status": "ok",
-          "postings": 8
-        },
-        {
-          "source": "ashby/Acorns",
-          "status": "ok",
-          "postings": 8
-        },
-        {
-          "source": "ashby/adaption",
-          "status": "ok",
-          "postings": 12
-        },
-        {
-          "source": "ashby/adaptivesecurity",
-          "status": "ok",
-          "postings": 12
-        },
-        {
-          "source": "ashby/aditude",
-          "status": "failed",
-          "postings": 0,
-          "error": "HTTP 404"
-        },
-        {
-          "source": "ashby/AeroVect",
-          "status": "ok",
-          "postings": 44
-        },
-        {
-          "source": "ashby/AfterQuery",
-          "status": "ok",
-          "postings": 40
-        },
-        {
-          "source": "ashby/Agentis-Capital-Advisors",
-          "status": "ok",
-          "postings": 30
-        },
-        {
-          "source": "ashby/algo1",
-          "status": "ok",
-          "postings": 4
-        },
-        {
-          "source": "ashby/allen-control-systems",
-          "status": "ok",
-          "postings": 19
-        },
-        {
-          "source": "ashby/allica-bank",
-          "status": "ok",
-          "postings": 33
-        },
-        {
-          "source": "ashby/alljoined",
-          "status": "ok",
-          "postings": 5
-        },
-        {
-          "source": "ashby/alloyenterprises",
-          "status": "ok",
-          "postings": 5
-        },
-        {
-          "source": "ashby/alphalifesci",
-          "status": "ok",
-          "postings": 2
-        },
-        {
-          "source": "ashby/alta-ares",
-          "status": "ok",
-          "postings": 46
-        }
-      ],
-      "postings": 4854,
-      "new_matches": 0,
-      "alerts_sent": 0,
-      "current_matches": 2,
-      "current_examples": [
-        {
-          "title": "People Systems Engineer",
-          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8861748002"
-        },
-        {
-          "title": "Site Reliability Engineer- II",
-          "url": "https://jobs.lever.co/zeta/f827a249-2537-4f7f-aade-25b829fc13f2"
-        }
-      ],
-      "filter_stages": {
-        "total": 4854,
-        "title": 70,
-        "location": 3,
-        "eligible": 2
-      },
-      "near_matches": {
-        "location": [
-          {
-            "title": "Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)",
-            "location": "Hybrid",
-            "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801"
-          },
-          {
-            "title": "Distributed Systems Engineer - Network Services",
-            "location": "Hybrid",
-            "url": "https://boards.greenhouse.io/cloudflare/jobs/8401112?gh_jid=8401112"
-          }
-        ],
-        "experience": [
-          {
-            "title": "Cloud Operations Engineer",
-            "location": "Bengaluru",
-            "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
-          }
-        ]
-      },
-      "company_boards_configured": 105,
-      "company_boards_scanned": 33
-    },
-    {
-      "at": "2026-11-27T18:53:19+00:00",
-      "boards": [
-        {
-          "source": "greenhouse/cloudflare",
-          "status": "ok",
-          "postings": 533
-        },
-        {
-          "source": "greenhouse/datadog",
-          "status": "ok",
-          "postings": 390
-        },
-        {
-          "source": "greenhouse/groww",
-          "status": "ok",
-          "postings": 9
-        },
-        {
-          "source": "greenhouse/mongodb",
-          "status": "ok",
-          "postings": 424
-        },
-        {
-          "source": "greenhouse/elastic",
-          "status": "ok",
-          "postings": 369
-        },
-        {
-          "source": "greenhouse/rubrik",
-          "status": "ok",
-          "postings": 232
-        },
-        {
-          "source": "greenhouse/databricks",
-          "status": "ok",
-          "postings": 889
-        },
-        {
-          "source": "greenhouse/gitlab",
-          "status": "ok",
-          "postings": 243
-        },
-        {
-          "source": "greenhouse/cockroachlabs",
-          "status": "ok",
-          "postings": 11
-        },
-        {
-          "source": "greenhouse/stripe",
-          "status": "ok",
-          "postings": 768
-        },
-        {
-          "source": "greenhouse/airtable",
-          "status": "ok",
-          "postings": 7
-        },
-        {
-          "source": "greenhouse/figma",
-          "status": "ok",
-          "postings": 140
-        },
-        {
-          "source": "lever/palantir",
-          "status": "ok",
-          "postings": 305
-        },
-        {
-          "source": "lever/zeta",
-          "status": "ok",
-          "postings": 38
-        },
-        {
-          "source": "lever/spotify",
-          "status": "ok",
-          "postings": 98
-        },
-        {
-          "source": "himalayas/devops engineer",
-          "status": "ok",
-          "postings": 20
-        },
-        {
-          "source": "himalayas/site reliability engineer",
-          "status": "ok",
-          "postings": 20
-        },
-        {
-          "source": "himalayas/cloud engineer",
-          "status": "ok",
-          "postings": 20
-        },
-        {
-          "source": "himalayas/linux administrator",
-          "status": "ok",
-          "postings": 20
-        },
-        {
-          "source": "ashby/cartesia",
-          "status": "ok",
-          "postings": 21
-        },
-        {
-          "source": "ashby/Carwow",
-          "status": "ok",
-          "postings": 48
-        },
-        {
-          "source": "ashby/castle",
-          "status": "ok",
-          "postings": 2
-        },
-        {
-          "source": "ashby/centerfield",
-          "status": "ok",
-          "postings": 21
-        },
-        {
-          "source": "ashby/cerebras",
-          "status": "ok",
-          "postings": 134
-        },
-        {
-          "source": "ashby/chambercardio",
-          "status": "ok",
-          "postings": 6
-        },
-        {
-          "source": "ashby/charge-robotics",
-          "status": "ok",
-          "postings": 15
-        },
-        {
-          "source": "ashby/chartahealth",
-          "status": "ok",
-          "postings": 21
-        },
-        {
-          "source": "ashby/circleback",
-          "status": "ok",
-          "postings": 9
-        },
-        {
-          "source": "ashby/civilgrid",
-          "status": "ok",
-          "postings": 8
-        },
-        {
-          "source": "ashby/claimsorted",
-          "status": "ok",
-          "postings": 16
-        },
-        {
-          "source": "ashby/clarium",
-          "status": "ok",
-          "postings": 9
-        },
-        {
-          "source": "ashby/clasp-group",
-          "status": "ok",
-          "postings": 12
-        },
-        {
-          "source": "ashby/claylabs",
-          "status": "ok",
-          "postings": 62
-        },
-        {
-          "source": "ashby/clera",
-          "status": "ok",
-          "postings": 300
-        },
-        {
-          "source": "ashby/clipboard",
-          "status": "ok",
-          "postings": 32
-        },
-        {
-          "source": "ashby/Close",
-          "status": "ok",
-          "postings": 3
-        },
-        {
-          "source": "ashby/cloudscaler",
-          "status": "ok",
-          "postings": 5
-        }
-      ],
-      "postings": 5260,
-      "new_matches": 0,
-      "alerts_sent": 0,
-      "current_matches": 2,
-      "current_examples": [
-        {
-          "title": "People Systems Engineer",
-          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8861748002"
-        },
-        {
-          "title": "Site Reliability Engineer- II",
-          "url": "https://jobs.lever.co/zeta/f827a249-2537-4f7f-aade-25b829fc13f2"
-        }
-      ],
-      "filter_stages": {
-        "total": 5260,
-        "title": 75,
-        "location": 3,
-        "eligible": 2
-      },
-      "near_matches": {
-        "location": [
-          {
-            "title": "Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)",
-            "location": "Hybrid",
-            "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801"
-          },
-          {
-            "title": "Distributed Systems Engineer - Network Services",
-            "location": "Hybrid",
-            "url": "https://boards.greenhouse.io/cloudflare/jobs/8401112?gh_jid=8401112"
-          }
-        ],
-        "experience": [
-          {
-            "title": "Cloud Operations Engineer",
-            "location": "Bengaluru",
-            "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
-          }
-        ]
-      },
-      "company_boards_configured": 105,
-      "company_boards_scanned": 33
-    },
-    {
       "at": "2026-11-28T01:55:06+00:00",
       "boards": [
         {
@@ -7474,6 +7007,239 @@
       "filter_stages": {
         "total": 4590,
         "title": 82,
+        "location": 3,
+        "eligible": 2
+      },
+      "near_matches": {
+        "location": [
+          {
+            "title": "Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)",
+            "location": "Hybrid",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801"
+          },
+          {
+            "title": "Distributed Systems Engineer - Network Services",
+            "location": "Hybrid",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8401112?gh_jid=8401112"
+          }
+        ],
+        "experience": [
+          {
+            "title": "Cloud Operations Engineer",
+            "location": "Bengaluru",
+            "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
+          }
+        ]
+      },
+      "company_boards_configured": 105,
+      "company_boards_scanned": 33
+    },
+    {
+      "at": "2026-12-11T21:53:45+00:00",
+      "boards": [
+        {
+          "source": "greenhouse/cloudflare",
+          "status": "ok",
+          "postings": 551
+        },
+        {
+          "source": "greenhouse/datadog",
+          "status": "ok",
+          "postings": 404
+        },
+        {
+          "source": "greenhouse/groww",
+          "status": "ok",
+          "postings": 11
+        },
+        {
+          "source": "greenhouse/mongodb",
+          "status": "ok",
+          "postings": 452
+        },
+        {
+          "source": "greenhouse/elastic",
+          "status": "ok",
+          "postings": 343
+        },
+        {
+          "source": "greenhouse/rubrik",
+          "status": "ok",
+          "postings": 230
+        },
+        {
+          "source": "greenhouse/databricks",
+          "status": "ok",
+          "postings": 803
+        },
+        {
+          "source": "greenhouse/gitlab",
+          "status": "ok",
+          "postings": 228
+        },
+        {
+          "source": "greenhouse/cockroachlabs",
+          "status": "ok",
+          "postings": 7
+        },
+        {
+          "source": "greenhouse/stripe",
+          "status": "ok",
+          "postings": 731
+        },
+        {
+          "source": "greenhouse/airtable",
+          "status": "ok",
+          "postings": 11
+        },
+        {
+          "source": "greenhouse/figma",
+          "status": "ok",
+          "postings": 147
+        },
+        {
+          "source": "lever/palantir",
+          "status": "ok",
+          "postings": 309
+        },
+        {
+          "source": "lever/zeta",
+          "status": "ok",
+          "postings": 33
+        },
+        {
+          "source": "lever/spotify",
+          "status": "empty",
+          "postings": 0
+        },
+        {
+          "source": "himalayas/devops engineer",
+          "status": "ok",
+          "postings": 20
+        },
+        {
+          "source": "himalayas/site reliability engineer",
+          "status": "ok",
+          "postings": 20
+        },
+        {
+          "source": "himalayas/cloud engineer",
+          "status": "ok",
+          "postings": 20
+        },
+        {
+          "source": "himalayas/linux administrator",
+          "status": "ok",
+          "postings": 20
+        },
+        {
+          "source": "ashby/ashby",
+          "status": "ok",
+          "postings": 65
+        },
+        {
+          "source": "ashby/assembledhq",
+          "status": "ok",
+          "postings": 17
+        },
+        {
+          "source": "ashby/astera",
+          "status": "ok",
+          "postings": 46
+        },
+        {
+          "source": "ashby/astro-mechanica",
+          "status": "ok",
+          "postings": 48
+        },
+        {
+          "source": "ashby/astronomer",
+          "status": "ok",
+          "postings": 20
+        },
+        {
+          "source": "ashby/atomic-invest",
+          "status": "ok",
+          "postings": 13
+        },
+        {
+          "source": "ashby/atominvest",
+          "status": "ok",
+          "postings": 13
+        },
+        {
+          "source": "ashby/auctor",
+          "status": "ok",
+          "postings": 11
+        },
+        {
+          "source": "ashby/augmodo",
+          "status": "ok",
+          "postings": 3
+        },
+        {
+          "source": "ashby/aurelian",
+          "status": "ok",
+          "postings": 7
+        },
+        {
+          "source": "ashby/aureliussystems",
+          "status": "ok",
+          "postings": 16
+        },
+        {
+          "source": "ashby/Authorium",
+          "status": "ok",
+          "postings": 3
+        },
+        {
+          "source": "ashby/avoca",
+          "status": "ok",
+          "postings": 9
+        },
+        {
+          "source": "ashby/backbone",
+          "status": "ok",
+          "postings": 3
+        },
+        {
+          "source": "ashby/base-power",
+          "status": "ok",
+          "postings": 205
+        },
+        {
+          "source": "ashby/baseten",
+          "status": "ok",
+          "postings": 111
+        },
+        {
+          "source": "ashby/basis-research",
+          "status": "ok",
+          "postings": 13
+        },
+        {
+          "source": "ashby/batoncorporation",
+          "status": "ok",
+          "postings": 16
+        }
+      ],
+      "postings": 4959,
+      "new_matches": 0,
+      "alerts_sent": 0,
+      "current_matches": 2,
+      "current_examples": [
+        {
+          "title": "People Systems Engineer",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8861748002"
+        },
+        {
+          "title": "Site Reliability Engineer- II",
+          "url": "https://jobs.lever.co/zeta/f827a249-2537-4f7f-aade-25b829fc13f2"
+        }
+      ],
+      "filter_stages": {
+        "total": 4959,
+        "title": 78,
         "location": 3,
         "eligible": 2
       },
